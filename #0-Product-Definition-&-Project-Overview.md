@@ -144,7 +144,9 @@ Otros servicios o plataformas en el mercado de alquiler de propiedades en San Ju
 
 ### 5.1 Prototipos iniciales
 
+Prototipo inicial de la pantalla principal y la vista de cada propiedad.
 
+https://www.figma.com/proto/bjPHgMqSUdabSZx7m26AZ7/Venture---Pricing-Page-(Community)?type=design&node-id=789-155023&t=grWESPUiH1HBCgoF-1&scaling=min-zoom&page-id=28%3A217
 
 # 2 - System Architecture Design
 
