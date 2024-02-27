@@ -8,7 +8,7 @@ En San Juan del Cesar, como en muchas otras ciudades colombianas, enfrentamos di
 
 Por último, el desafío de cambiar la costumbre de lo análogo a lo digital también se presenta en nuestro entorno. Estamos en un momento crucial donde la transición hacia plataformas digitales puede mejorar la eficiencia y la transparencia en los procesos de arrendamiento. ¡Explorar estas soluciones puede ser clave para superar estos desafíos y mejorar la experiencia de alquiler en nuestra ciudad!
   
-La aplicación web "IRentYou" se desarrolla con el propósito de mejorar la experiencia de alquiler de propiedades en San Juan del Cesar. Busca abordar los desafíos en los procesos tradicionales de alquiler, ofreciendo una solución centrada en el usuario y eficiente. La plataforma busca facilitar la comunicación, transparencia y eficiencia entre arrendadores y arrendatarios, mejorando la búsqueda de propiedades, simplificando la gestión de pagos y fomentando interacciones positivas. Entre sus funciones clave se encuentran un diseño centrado en el usuario, una interfaz intuitiva, notificaciones personalizadas, filtros de búsqueda de propiedades y mensajería directa. Sin embargo, la aplicación enfrenta limitaciones como la disponibilidad de internet, alcance geográfico, conocimientos tecnológicos de los usuarios, confianza y seguridad, recursos financieros, competencia y la necesidad de una efectiva comunicación y colaboración entre las partes involucradas.
+A eso llega la aplicación web "IRentYou" , este aplicativo se desarrolla con el propósito de mejorar la experiencia de alquiler de propiedades en San Juan del Cesar. Busca abordar los desafíos en los procesos tradicionales de alquiler, ofreciendo una solución centrada en el usuario y eficiente. La plataforma busca facilitar la comunicación, transparencia y eficiencia entre arrendadores y arrendatarios, mejorando la búsqueda de propiedades, simplificando la gestión de pagos y fomentando interacciones positivas. Entre sus funciones clave se encuentran un diseño centrado en el usuario, una interfaz intuitiva, notificaciones personalizadas, filtros de búsqueda de propiedades y mensajería directa. Sin embargo, la aplicación enfrenta limitaciones como la disponibilidad de internet, alcance geográfico, conocimientos tecnológicos de los usuarios, confianza y seguridad, recursos financieros, competencia y la necesidad de una efectiva comunicación y colaboración entre las partes involucradas.
 
 
 ### 1.2 Personas y roles del proyecto
@@ -24,10 +24,10 @@ La aplicación web "IRentYou" se desarrolla con el propósito de mejorar la expe
 ### 1.3 Público objetivo y contexto
 
 Público Objetivo:
-Propietarios de viviendas, inquilinos, administradores de propiedades y usuarios generales interesados en el mercado de alquiler de propiedades en San Juan del Cesar.
+Propietarios de viviendas, inquilinos, administradores de propiedades y usuarios generales interesados en el mercado de alquiler de propiedades en San Juan del Cesar y en cualquier otra parte de Colombia (inicialmente).
 
 Contexto:
-El mercado de alquiler en San Juan del Cesar presenta desafíos en procesos tradicionales. "IRentYou" surge como una solución innovadora, considerando niveles variados de habilidad tecnológica, competencia local, transformación del mercado, condiciones geográficas, y la necesidad de seguridad y transparencia en transacciones. El objetivo es mejorar la experiencia de alquiler, ofreciendo eficiencia y confianza.
+El mercado de alquiler en Colombia presenta desafíos en procesos tradicionales. "IRentYou" surge como una solución innovadora, considerando niveles variados de habilidad tecnológica, competencia local, transformación del mercado, condiciones geográficas, y la necesidad de seguridad y transparencia en transacciones. El objetivo es mejorar la experiencia de alquiler, ofreciendo eficiencia y confianza.
 
 ### 1.4 Descripción del proceso de interacción
 
@@ -144,9 +144,7 @@ Otros servicios o plataformas en el mercado de alquiler de propiedades en San Ju
 
 ### 5.1 Prototipos iniciales
 
-Prototipo inicial de la pantalla principal y la vista de cada propiedad.
 
-https://www.figma.com/proto/bjPHgMqSUdabSZx7m26AZ7/Venture---Pricing-Page-(Community)?type=design&node-id=789-155023&t=grWESPUiH1HBCgoF-1&scaling=min-zoom&page-id=28%3A217
 
 # 2 - System Architecture Design
 
