@@ -4,6 +4,10 @@
 
 ### 1.1 Descripción del problema y su solución software
 
+En San Juan del Cesar, como en muchas otras ciudades colombianas, enfrentamos diversos problemas en el ámbito del arrendamiento. Uno de los principales desafíos es el significativo aumento de los precios de alquiler, como se informa en este artículo de El Espectador (https://www.elespectador.com/economia/vivir-en-arriendo-en-colombia-se-esta-haciendo-mas-dificil-que-sucede-noticias-colombia/). Además, la inseguridad respecto al incumplimiento de pagos y acuerdos establecidos también es una preocupación, según lo destacado en este informe de Semana (https://www.semana.com/nacion/medellin/articulo/alerta-en-sector-inmobiliario-cientos-de-familias-denuncian-incumplimientos-en-la-entrega-de-sus-viviendas/202330/).
+
+Por último, el desafío de cambiar la costumbre de lo análogo a lo digital también se presenta en nuestro entorno. Estamos en un momento crucial donde la transición hacia plataformas digitales puede mejorar la eficiencia y la transparencia en los procesos de arrendamiento. ¡Explorar estas soluciones puede ser clave para superar estos desafíos y mejorar la experiencia de alquiler en nuestra ciudad!
+  
 La aplicación web "IRentYou" se desarrolla con el propósito de mejorar la experiencia de alquiler de propiedades en San Juan del Cesar. Busca abordar los desafíos en los procesos tradicionales de alquiler, ofreciendo una solución centrada en el usuario y eficiente. La plataforma busca facilitar la comunicación, transparencia y eficiencia entre arrendadores y arrendatarios, mejorando la búsqueda de propiedades, simplificando la gestión de pagos y fomentando interacciones positivas. Entre sus funciones clave se encuentran un diseño centrado en el usuario, una interfaz intuitiva, notificaciones personalizadas, filtros de búsqueda de propiedades y mensajería directa. Sin embargo, la aplicación enfrenta limitaciones como la disponibilidad de internet, alcance geográfico, conocimientos tecnológicos de los usuarios, confianza y seguridad, recursos financieros, competencia y la necesidad de una efectiva comunicación y colaboración entre las partes involucradas.
 
 
